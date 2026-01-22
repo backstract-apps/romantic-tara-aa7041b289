@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: romantic-tara-aa7041b289-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: romantic-tara-aa7041b289
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
